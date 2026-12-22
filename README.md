@@ -246,7 +246,7 @@ If you build on Vira, attribution is appreciated.
 
 ## About Nextern
 
-Vira is an independent open-source project by **Nextern**, a digital product and software brand focused on practical, professionally engineered web applications and developer products.
+Vira is an independent open-source project by [**Nextern**](https://nextern.ir), a digital product and software brand focused on practical, professionally engineered web applications and developer products. See more at [nextern.ir/products](https://nextern.ir/products).
 
 ## License
 

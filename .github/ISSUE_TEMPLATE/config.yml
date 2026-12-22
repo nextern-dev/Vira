@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and ideas
+    url: https://github.com/nextern-dev/Vira/discussions
+    about: Ask questions and share ideas in Discussions.
+  - name: Nextern
+    url: https://nextern.ir/contact
+    about: Contact the Nextern team.
