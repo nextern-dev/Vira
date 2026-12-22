@@ -30,6 +30,8 @@ jobs:
 
     env:
       DATABASE_URL: postgresql://postgres:postgres@127.0.0.1:5432/app_db
+      # CI-only placeholder so the production build can complete; never used outside CI.
+      AUTH_SECRET: ci-only-placeholder-secret-not-used-in-production
 
     steps:
       - name: Checkout
